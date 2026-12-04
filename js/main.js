@@ -1,3 +1,3 @@
 import { getPhotos } from './data.js';
-
-getPhotos();
+import { renderPictures } from './pictures.js';
+renderPictures(getPhotos());

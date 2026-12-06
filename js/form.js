@@ -1,3 +1,5 @@
+import {resetScale} from './scale.js';
+import {resetEffects} from './effects.js';
 const MAX_HASHTAG_COUNT = 5;
 const MAX_COMMENT_LENGTH = 140;
 const VALID_SYMBOLS = /^#[a-zа-яё0-9]{1,19}$/i;
@@ -24,12 +26,16 @@ const pristine = new Pristine(form, {
 });
 
 const showModal = () => {
+  resetScale();
+  resetEffects();
   overlay.classList.remove('hidden');
   body.classList.add('modal-open');
   document.addEventListener('keydown', onDocumentKeydown);
 };
 
 const hideModal = () => {
+  resetScale();
+  resetEffects();
   form.reset();
   pristine.reset();
   fileField.value = '';

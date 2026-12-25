@@ -4,6 +4,7 @@ const errorTemplate = document.querySelector('#error').content.querySelector('.e
 
 function showLoadErrorAlert(message) {
   const alertElement = document.createElement('div');
+  alertElement.classList.add('data-error');
   alertElement.style.position = 'fixed';
   alertElement.style.zIndex = '100';
   alertElement.style.left = '0';

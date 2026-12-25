@@ -24,15 +24,15 @@ const EFFECTS = {
     range: { min: 0, max: 100 },
     start: 100,
     step: 1,
-    formatStyle: (value) => `invert(${value}%)`,
-    formatValue: (value) => `${value}%`,
+    formatStyle: (value) => `invert(${value / 100})`,
+    formatValue: (value) => value,
   },
   phobos: {
     range: { min: 0, max: 3 },
     start: 3,
     step: 0.1,
     formatStyle: (value) => `blur(${value}px)`,
-    formatValue: (value) => `${value}px`,
+    formatValue: (value) => value,
   },
   heat: {
     range: { min: 1, max: 3 },
